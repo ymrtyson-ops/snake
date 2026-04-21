@@ -1,0 +1,6 @@
+{
+  "name": "Neon Serpent Synthesizer",
+  "description": "A web app combining a Snake game with a dark neon music player",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
